@@ -2,7 +2,7 @@
 
 A modern and responsive developer portfolio built with Next.js, React, Tailwind CSS, and GSAP to showcase my projects, technical skills, and professional journey.
 
-## 🚀 Live Demo
+## 🚀 Live Demo 
 
 Visit my portfolio: [https://your-portfolio-link.vercel.app](https://parinimishrai.vercel.app/)
 
